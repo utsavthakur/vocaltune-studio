@@ -1,0 +1,7 @@
+{
+  "name": "VocalTune Studio",
+  "description": "A vocal recording studio with pitch effects, reverb, and AI-powered lyrics generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
